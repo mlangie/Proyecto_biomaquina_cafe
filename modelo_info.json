@@ -1,0 +1,249 @@
+{
+ "features": [
+  "municipio",
+  "precipitacion_anual_mm",
+  "temperatura_media_C",
+  "temperatura_max_C",
+  "temperatura_min_C",
+  "humedad_relativa_pct",
+  "radiacion_solar_MJ_m2_dia",
+  "prev_AreaSembrada",
+  "prev_produccio",
+  "prev_rendimiento",
+  "prev_pct_area_no_cosechada"
+ ],
+ "numericas": [
+  "precipitacion_anual_mm",
+  "temperatura_media_C",
+  "temperatura_max_C",
+  "temperatura_min_C",
+  "humedad_relativa_pct",
+  "radiacion_solar_MJ_m2_dia",
+  "prev_AreaSembrada",
+  "prev_produccio",
+  "prev_rendimiento",
+  "prev_pct_area_no_cosechada"
+ ],
+ "clases": [
+  "BAJO",
+  "MEDIO",
+  "ALTO"
+ ],
+ "municipios": [
+  "Almaguer",
+  "Argelia",
+  "Balboa",
+  "Bolívar",
+  "Buenos Aires",
+  "Cajibío",
+  "Caldono",
+  "Caloto",
+  "Corinto",
+  "El Tambo",
+  "Florencia",
+  "Inzá",
+  "Jambaló",
+  "La Sierra",
+  "La Vega",
+  "Mercaderes",
+  "Miranda",
+  "Morales",
+  "Patía",
+  "Piendamó - Tunía",
+  "Popayán",
+  "Puracé",
+  "Páez",
+  "Rosas",
+  "San Sebastián",
+  "Santa Rosa",
+  "Santander de Quilichao",
+  "Silvia",
+  "Sotará Paispamba",
+  "Sucre",
+  "Suárez",
+  "Timbío",
+  "Toribío",
+  "Totoró"
+ ],
+ "rangos": {
+  "precipitacion_anual_mm": {
+   "min": 667.08,
+   "max": 2365.08,
+   "mediana": 1305.34
+  },
+  "temperatura_media_C": {
+   "min": 14.45,
+   "max": 23.8,
+   "mediana": 16.81
+  },
+  "temperatura_max_C": {
+   "min": 22.4,
+   "max": 33.96,
+   "mediana": 25.965
+  },
+  "temperatura_min_C": {
+   "min": 6.65,
+   "max": 19.23,
+   "mediana": 9.31
+  },
+  "humedad_relativa_pct": {
+   "min": 79.32,
+   "max": 87.01,
+   "mediana": 83.555
+  },
+  "radiacion_solar_MJ_m2_dia": {
+   "min": 13.42,
+   "max": 15.63,
+   "mediana": 14.91
+  },
+  "prev_AreaSembrada": {
+   "min": 3.94,
+   "max": 8553.23,
+   "mediana": 1917.615
+  },
+  "prev_produccio": {
+   "min": 0.0,
+   "max": 10233.9,
+   "mediana": 1829.5
+  },
+  "prev_rendimiento": {
+   "min": 0.0,
+   "max": 1.8,
+   "mediana": 1.13
+  },
+  "prev_pct_area_no_cosechada": {
+   "min": 0.0,
+   "max": 100.0,
+   "mediana": 13.487950000000001
+  }
+ },
+ "umbrales_riesgo": {
+  "bajo_medio": 11.192966666666667,
+  "medio_alto": 14.666733333333331
+ },
+ "n_entrenamiento_final": 168,
+ "metricas_test": [
+  {
+   "Modelo": "Baseline (siempre ALTO)",
+   "Accuracy": 0.9411764705882353,
+   "Balanced Accuracy": 0.3333333333333333,
+   "Precision macro": 0.3137254901960784,
+   "Recall macro": 0.3333333333333333,
+   "F1 macro": 0.32323232323232326
+  },
+  {
+   "Modelo": "Decision Tree",
+   "Accuracy": 0.9117647058823529,
+   "Balanced Accuracy": 0.6458333333333334,
+   "Precision macro": 0.4166666666666667,
+   "Recall macro": 0.6458333333333334,
+   "F1 macro": 0.4559139784946236
+  },
+  {
+   "Modelo": "Random Forest",
+   "Accuracy": 0.7941176470588235,
+   "Balanced Accuracy": 0.6041666666666666,
+   "Precision macro": 0.4444444444444444,
+   "Recall macro": 0.6041666666666666,
+   "F1 macro": 0.46551724137931033
+  }
+ ],
+ "metricas_validation": [
+  {
+   "Modelo": "Decision Tree",
+   "Accuracy": 0.29411764705882354,
+   "Balanced Accuracy": 0.3333333333333333,
+   "Precision macro": 0.4583333333333333,
+   "Recall macro": 0.3333333333333333,
+   "F1 macro": 0.32962962962962966
+  },
+  {
+   "Modelo": "Random Forest",
+   "Accuracy": 0.4117647058823529,
+   "Balanced Accuracy": 0.38095238095238093,
+   "Precision macro": 0.39646464646464646,
+   "Recall macro": 0.38095238095238093,
+   "F1 macro": 0.3166666666666667
+  }
+ ],
+ "metricas_train": [
+  {
+   "Modelo": "Decision Tree",
+   "Accuracy": 0.664179104477612,
+   "Balanced Accuracy": 0.6656565656565657,
+   "Precision macro": 0.7155910445771315,
+   "Recall macro": 0.6656565656565657,
+   "F1 macro": 0.6632137916672866
+  },
+  {
+   "Modelo": "Random Forest",
+   "Accuracy": 0.9701492537313433,
+   "Balanced Accuracy": 0.9696969696969697,
+   "Precision macro": 0.9716312056737589,
+   "Recall macro": 0.9696969696969697,
+   "F1 macro": 0.9696342305037957
+  }
+ ],
+ "metricas_alto": [
+  {
+   "Modelo": "Decision Tree",
+   "Precision ALTO": 1.0,
+   "Recall ALTO": 0.9375,
+   "F1 ALTO": 0.967741935483871
+  },
+  {
+   "Modelo": "Random Forest",
+   "Precision ALTO": 1.0,
+   "Recall ALTO": 0.8125,
+   "F1 ALTO": 0.896551724137931
+  },
+  {
+   "Modelo": "Baseline",
+   "Precision ALTO": 0.9411764705882352,
+   "Recall ALTO": 1.0,
+   "F1 ALTO": 0.9696969696969696
+  }
+ ],
+ "matriz_confusion_test": [
+  [
+   1,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0
+  ],
+  [
+   2,
+   0,
+   30
+  ]
+ ],
+ "distribucion_test": {
+  "ALTO": 32,
+  "BAJO": 1,
+  "MEDIO": 1
+ },
+ "distribucion_validation": {
+  "ALTO": 28,
+  "BAJO": 4,
+  "MEDIO": 2
+ },
+ "distribucion_train": {
+  "BAJO": 45,
+  "ALTO": 45,
+  "MEDIO": 44
+ },
+ "shap": [
+  {
+   "variable": "num__prev_pct_area_no_cosechada",
+   "shap_importancia_media": 0.1509809860734908
+  },
+  {
+   "variable": "num__radiacion_solar_MJ_m2_dia",
+   "shap_importancia_media": 0.0399668313271254
+  }
+ ]
+}
