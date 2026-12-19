@@ -8,9 +8,19 @@ import joblib
 import pandas as pd
 
 BASE = Path(__file__).parent
-RUTA_MODELO = BASE / "modelo" / "modelo_final_DecisionTree.joblib"
-RUTA_INFO = BASE / "modelo" / "modelo_info.json"
-RUTA_EJEMPLOS = BASE / "datos" / "ejemplos_2025.csv"
+
+
+def _buscar(nombre, carpeta):
+    """Busca el archivo en su carpeta y, si no está ahí, junto a app.py."""
+    for ruta in (BASE / carpeta / nombre, BASE / nombre):
+        if ruta.exists():
+            return ruta
+    return BASE / carpeta / nombre
+
+
+RUTA_MODELO = _buscar("modelo_final_DecisionTree.joblib", "modelo")
+RUTA_INFO = _buscar("modelo_info.json", "modelo")
+RUTA_EJEMPLOS = _buscar("ejemplos_2025.csv", "datos")
 
 NOMBRES = {
     "precipitacion_anual_mm": "la precipitación anual (mm)",
